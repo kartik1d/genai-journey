@@ -7,7 +7,10 @@ authors = [
     { name = "kartik.sharma", email = "kartikkartik998@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "openai>=3.76.1",
+    "python-dotenv>=1.2.5",
+]
 
 [project.scripts]
 genai-journey = "genai_journey:main"
